@@ -1,0 +1,1 @@
+# arithmetic-coding-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 arithmetic_coding.py\n```\n
